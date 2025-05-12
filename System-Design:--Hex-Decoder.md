@@ -1,10 +1,9 @@
-# Project Idea: Hex Decoder
 While my ultimate goal is to create a variant on the 6502, I started with the simple requirements:
 > **"Use four of the sixteen switches on the Basys 3 to as binary encoder, and display the their converted Hex Values on the built in 7-Segment display."**
 
 I later expanded this to allow each segment to be individually encoded.
 
-## Language Choice
+# Language Choice
 In traditional programming, languages are compiled to machine code. But wait, we don't have a machine yet; the point is make one. Instead, **H**ardware **D**esign **L**anguages (**HDL**) are compiled to a _design_. There are several choices for writing HDL:
 - **Verilog**: the "basic" choice. 
 - **VHDL**: Designed for use in the defense industry, it orients itself towards preemptive design verification through the use of types.
@@ -14,15 +13,15 @@ Because this project is for a C Class (Weird right? Somehow this professor trust
 1. Provide ideas that come from software engineering in a way that doesn't make sense (at least to me) for hardware engineering.
 2. Added unneeded complexity (especially for a beginner like myself).
 
-## References
+# References
 While working this project, I used the following as references:
 - [AMD official university training guides (2015 Verilog)](https://www.amd.com/en/corporate/university-program/vivado/vivado-teaching-material/hdl-design.html)
 - [Verilog Reference by ChipVerify](https://www.chipverify.com/tutorials/verilog)
 
-## Basic Setup
+# Basic Setup
 When designing for a particular piece of hardware, access to the hardware is defined using a **hardware constraint file** (`.xdc`), which maps the pins and ports of the board to variables for use as `inputs` and `outputs`. Thankfully, a [master file](https://www.amd.com/content/dam/amd/en/documents/university/vivado-teaching/hdl-design/2015x/Basys3/supporting-material/Basys3_Master.xdc) is provided by AMD and Digilent
 
-### Hardware Constraints
+## Hardware Constraints
 While we don't have to write the constraint, we _do_ have to uncomment out the parts we want to use. While its temping to uncomment everything, unused variables will give annoying warnings. I used the following:
 ```
 # Clock signal
@@ -104,6 +103,6 @@ While I started with a single file, I eventually chose to split the design into 
 - The [display segment selector](7Segment_Hex.srcs/sources_1/new/Btn_MoveSelect.v)
 - And the [7-segement display driver](7Segment_Hex.srcs/sources_1/new/Btn_MoveSelect.v)
 
-## Component Designs
-### 
+# Component Designs
+## [TODO]
 
