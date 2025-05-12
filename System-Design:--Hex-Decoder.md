@@ -9,7 +9,7 @@ In traditional programming, languages are compiled to machine code. But wait, we
 - **VHDL**: Designed for use in the defense industry, it orients itself towards preemptive design verification through the use of types.
 - **SystemVerilog**: A modern superset of Verilog that supports ideas similar to OOP. It's been compared to Java.
 
-Because this project is for a C Class (Weird right? Somehow this professor trusts me), I chose **Verilog 2001*. Like C, its a minimal language, and has C-like ideas, including how easy to shoot yourself in the foot. (Or maybe EE is hard, who knows?) In a similar sense, I chose against using VHDL and SystemVerilog because they:
+Because this project is for a C Class (Weird right? Somehow this professor trusts me), I chose _Verilog 2001_. Like C, its a minimal language, and has C-like ideas, including how easy to shoot yourself in the foot. (Or maybe EE is hard, who knows?) In a similar sense, I chose against using VHDL and SystemVerilog because they:
 1. Provide ideas that come from software engineering in a way that doesn't make sense (at least to me) for hardware engineering.
 2. Added unneeded complexity (especially for a beginner like myself).
 
