@@ -26,10 +26,10 @@ While we don't have to write the constraint, we _do_ have to uncomment out the p
 
 ### Project Structure
 While I started with a single file, I eventually chose to split the design into four components and a ["main"](7Segment_Hex.srcs/sources_1/new/main.v) file:
-- Four [binary to hex encoders](7Segment_Hex.srcs/sources_1/new/sw_EncodeHex.v)
-- A [display segment selector](7Segment_Hex.srcs/sources_1/new/Btn_MoveSelect.v)
-- A [data state manager](7Segment_Hex.srcs/sources_1/new/btn_inc.v)
-- And the [driver for the 7-segement display](7Segment_Hex.srcs/sources_1/new/SevenSegment_Hex.v)
+- Four [binary to hex encoders](/7Segment_Hex.srcs/sources_1/new/sw_EncodeHex.v)
+- A [display segment selector](/7Segment_Hex.srcs/sources_1/new/Btn_MoveSelect.v)
+- A [data state manager](/7Segment_Hex.srcs/sources_1/new/btn_inc.v)
+- And the [driver for the 7-segement display](/7Segment_Hex.srcs/sources_1/new/SevenSegment_Hex.v)
 
 # Component Designs
 ![Full Design Schematic](https://github.com/werydude/FPGA-Demo/blob/main/report_data/RTL_Design.png)
