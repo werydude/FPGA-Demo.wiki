@@ -26,11 +26,19 @@ While we don't have to write the constraint, we _do_ have to uncomment out the p
 
 ### Project Structure
 While I started with a single file, I eventually chose to split the design into four components and a ["main"](7Segment_Hex.srcs/sources_1/new/main.v) file:
-- A [binary to hex encoder](7Segment_Hex.srcs/sources_1/new/sw_EncodeHex.v)
+- Four [binary to hex encoders](7Segment_Hex.srcs/sources_1/new/sw_EncodeHex.v)
 - A [display segment selector](7Segment_Hex.srcs/sources_1/new/Btn_MoveSelect.v)
 - A [data state manager](7Segment_Hex.srcs/sources_1/new/btn_inc.v)
 - And the [driver for the 7-segement display](7Segment_Hex.srcs/sources_1/new/SevenSegment_Hex.v)
 
 # Component Designs
-## [TODO]
+![Full Design Schematic](https://github.com/werydude/FPGA-Demo/blob/main/report_data/RTL_Design.png)
+## Binary to Hex Encoder
+![Binary to Hex Encoder Schematic](https://github.com/werydude/FPGA-Demo/blob/main/report_data/sw_EncodeHex.png)
+## Display Segment Selector
+![Display Segment Selector Schematic](https://github.com/werydude/FPGA-Demo/blob/main/report_data/mv_sel.png)
+## Data State Manager
+![Data State Manager Schematic](https://github.com/werydude/FPGA-Demo/blob/main/report_data/btn_inc.png)
+## 7-Segement Display Driver
+![7-Segement Display Driver Schematic](https://github.com/werydude/FPGA-Demo/blob/main/report_data/SevenSegment_hex.png)
 
